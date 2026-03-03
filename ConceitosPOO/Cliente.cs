@@ -10,7 +10,8 @@ namespace ConceitosPOO
     {
         private string _nome;
         private string _cpf;
-        private string Nome 
+
+        public string Nome 
         {
             get
             {  
@@ -24,7 +25,7 @@ namespace ConceitosPOO
                     throw new Exception("O nome não pode estar vazio");
             }
         }
-        private string Cpf
+        public string Cpf
         { 
             get => _cpf;
             set
