@@ -38,5 +38,6 @@ namespace ConceitosPOO
                 }
             }
         }
+        public Cliente(string nome, string cpf)
     }
 }
