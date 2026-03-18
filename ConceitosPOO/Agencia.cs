@@ -27,7 +27,7 @@ namespace ConceitosPOO
         }
         public int Numero {
             get => _numero;
-            private set;
+            private set
             {
                 _numero = value;
             }

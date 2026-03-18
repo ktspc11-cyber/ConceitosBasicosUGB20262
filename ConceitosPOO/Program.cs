@@ -33,4 +33,6 @@ conta.Saque(500);
 //exibir saldo
 Console.WriteLine($"A conta número {conta.Numero} possui saldo {conta.Saldo}");
 
+conta.Deposito(-100);
+
 //A partir do video identifique as tecnologias utilizadas para o desenvolvimento das soluções apresentadas. Recomenda-se ler os artigos do blog relacionados ao vídeo.

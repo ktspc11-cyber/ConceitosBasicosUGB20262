@@ -28,13 +28,20 @@ namespace ConceitosPOO
             get => _saldo;
             private set => _saldo = value;
         }
+
         public void Deposito(decimal valor)
         {
-
+            if (valor > 0)
+                this.Saldo += valor; //saldo = saldo + valor;
+            else
+                throw new ArgumentException("O valor tem que ser positivo");
         }
         public void Saque(decimal valor)
         {
-
+            if (valor > 0)
+                this.Saldo = valor; //saldo = saldo + valor;
+            else
+                throw new ArgumentException("O valor tem que ser positivo");
         }
     }
 }
